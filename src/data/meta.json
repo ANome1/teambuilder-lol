@@ -2,7 +2,7 @@
   "soloq": {
     "source": "OP.GG",
     "patch": "26.24",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-17",
     "roles": {
       "top": [
         {"id":"Malphite","tier":1,"winRate":0.51,"pickRate":0.07,"banRate":0.18,"games":60511},
@@ -281,7 +281,7 @@
   },
   "pro": {
     "source": "Leaguepedia",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-17",
     "patches": ["26.20"],
     "games": 130,
     "tournaments": ["Worlds 2026 Main Event","Worlds 2026 Play-In","LCP Wildcard 2026 Playoffs","VCS 2026 Finals Stage 2"],
